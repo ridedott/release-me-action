@@ -1,3 +1,22 @@
+## [3.10.134](https://github.com/ridedott/release-me-action/compare/v3.10.133...v3.10.134) (2026-12-02)
+
+### Chores
+
+- **deps-dev:** bump @babel/core from 7.27.4 to 7.29.13
+  ([5f0af86](https://github.com/ridedott/release-me-action/commit/5f0af86e85ceda274797a982a8c8dce37693cee0))
+- **deps-dev:** bump @commitlint/config-conventional from 21.2.4 to 21.3.0
+  ([32cacda](https://github.com/ridedott/release-me-action/commit/32cacda5ddb8d063091206bbb015f9b5a1aa04e2))
+- **deps-dev:** bump @swc/core from 1.16.21 to 1.16.22
+  ([4380afa](https://github.com/ridedott/release-me-action/commit/4380afa876271c942af483d7f7581f05d4603c22))
+- **deps-dev:** bump @types/node from 26.6.6 to 26.6.11
+  ([ce7d009](https://github.com/ridedott/release-me-action/commit/ce7d009f5cdbe9caab48fe15c45d3900114972f6))
+- **deps-dev:** bump lint-staged from 17.6.1 to 17.6.2
+  ([0d69990](https://github.com/ridedott/release-me-action/commit/0d6999037ef0fe25302deab3c2588d36fe04627a))
+- **deps-dev:** bump lint-staged from 17.6.2 to 17.6.3
+  ([b2b87fa](https://github.com/ridedott/release-me-action/commit/b2b87fad198c878951e1636a2ec529806bbdf84f))
+- **deps:** bump cross-spawn
+  ([2694524](https://github.com/ridedott/release-me-action/commit/269452408dc74aa9d2692f55c4948f77eb7db251))
+
 ## [3.10.133](https://github.com/ridedott/release-me-action/compare/v3.10.132...v3.10.133) (2026-11-19)
 
 ### Chores
