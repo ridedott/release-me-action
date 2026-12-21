@@ -1,3 +1,10 @@
+## [3.10.140](https://github.com/ridedott/release-me-action/compare/v3.10.139...v3.10.140) (2026-12-21)
+
+### Chores
+
+- **deps:** bump @semantic-release/npm from 13.2.0 to 14.0.0
+  ([d3b55aa](https://github.com/ridedott/release-me-action/commit/d3b55aa18f50abf0c33de62ffeeb17c885b1c132))
+
 ## [3.10.139](https://github.com/ridedott/release-me-action/compare/v3.10.138...v3.10.139) (2026-12-21)
 
 ### Chores
