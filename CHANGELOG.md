@@ -1,3 +1,10 @@
+## [3.10.139](https://github.com/ridedott/release-me-action/compare/v3.10.138...v3.10.139) (2026-12-21)
+
+### Chores
+
+- **deps:** bump @semantic-release/changelog from 7.0.0 to 8.0.0
+  ([03676b9](https://github.com/ridedott/release-me-action/commit/03676b91644ca5f646761da86975f23f400a08a4))
+
 ## [3.10.138](https://github.com/ridedott/release-me-action/compare/v3.10.137...v3.10.138) (2026-12-21)
 
 ### Chores
