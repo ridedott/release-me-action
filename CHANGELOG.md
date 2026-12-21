@@ -1,3 +1,12 @@
+## [3.10.136](https://github.com/ridedott/release-me-action/compare/v3.10.135...v3.10.136) (2026-12-21)
+
+### Chores
+
+- **deps-dev:** bump lint-staged from 17.6.3 to 17.7.0
+  ([b60f16b](https://github.com/ridedott/release-me-action/commit/b60f16bb4e2692c9e62cf5dba423f5c6d9ab743e))
+- **deps:** bump @vercel/ncc from 0.45.0 to 0.45.1
+  ([8bdacf2](https://github.com/ridedott/release-me-action/commit/8bdacf25582532597141894de380bc3ad40e36d1))
+
 ## [3.10.135](https://github.com/ridedott/release-me-action/compare/v3.10.134...v3.10.135) (2026-12-21)
 
 ### Chores
