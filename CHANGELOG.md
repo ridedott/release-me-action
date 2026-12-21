@@ -1,3 +1,14 @@
+## [3.10.138](https://github.com/ridedott/release-me-action/compare/v3.10.137...v3.10.138) (2026-12-21)
+
+### Chores
+
+- **deps-dev:** bump @types/node from 26.6.11 to 26.6.12
+  ([e6c1776](https://github.com/ridedott/release-me-action/commit/e6c1776262ce79fe3e0e07e374ea8bc17b283a4c))
+- **deps-dev:** bump commitizen from 4.3.2 to 6.1.0
+  ([aebe471](https://github.com/ridedott/release-me-action/commit/aebe471460579a43557cf27407ab44244e13f9b5))
+- **deps:** bump @semantic-release/release-notes-generator from 14.1.1 to 15.0.1
+  ([c38f25b](https://github.com/ridedott/release-me-action/commit/c38f25b51db7f5c37a3e05e3bed338294bafec8f))
+
 ## [3.10.137](https://github.com/ridedott/release-me-action/compare/v3.10.136...v3.10.137) (2026-12-21)
 
 ### Chores
