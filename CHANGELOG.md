@@ -1,3 +1,10 @@
+## [3.10.141](https://github.com/ridedott/release-me-action/compare/v3.10.140...v3.10.141) (2026-12-21)
+
+### Chores
+
+- **deps:** bump @semantic-release/commit-analyzer from 13.0.1 to 14.0.0
+  ([c6e58fe](https://github.com/ridedott/release-me-action/commit/c6e58fe814d3e36f7635a85f84053685452cb35a))
+
 ## [3.10.140](https://github.com/ridedott/release-me-action/compare/v3.10.139...v3.10.140) (2026-12-21)
 
 ### Chores
