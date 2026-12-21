@@ -1,3 +1,12 @@
+## [3.10.137](https://github.com/ridedott/release-me-action/compare/v3.10.136...v3.10.137) (2026-12-21)
+
+### Chores
+
+- **deps-dev:** bump @swc/core from 1.16.22 to 1.16.31
+  ([759c8f1](https://github.com/ridedott/release-me-action/commit/759c8f136c642c49f4c533294a89c1568f462195))
+- **deps:** bump @semantic-release/exec from 6.0.3 to 8.0.0
+  ([239a2fe](https://github.com/ridedott/release-me-action/commit/239a2fe584f403be9dd6a25cdd313e96bc8e107f))
+
 ## [3.10.136](https://github.com/ridedott/release-me-action/compare/v3.10.135...v3.10.136) (2026-12-21)
 
 ### Chores
