@@ -14,7 +14,7 @@
     "@semantic-release/github": "^10.3.5",
     "@semantic-release/npm": "^13.2.0",
     "@semantic-release/release-notes-generator": "^14.1.1",
-    "@vercel/ncc": "^0.45.0",
+    "@vercel/ncc": "^0.45.1",
     "conventional-commits-parser": "^5.0.0",
     "eval": "^0.1.8",
     "joi": "^18.3.2",
