@@ -1,3 +1,12 @@
+## [3.10.135](https://github.com/ridedott/release-me-action/compare/v3.10.134...v3.10.135) (2026-12-21)
+
+### Chores
+
+- **deps-dev:** bump semver from 6.3.1 to 6.3.2
+  ([af26d68](https://github.com/ridedott/release-me-action/commit/af26d68812d8697f78233cfe5f4ca077eee3aec2))
+- **deps:** bump @semantic-release/github from 10.3.5 to 13.0.0
+  ([901dc0c](https://github.com/ridedott/release-me-action/commit/901dc0c1c85b8db7f94bdd0232f3c76f1f0df99e))
+
 ## [3.10.134](https://github.com/ridedott/release-me-action/compare/v3.10.133...v3.10.134) (2026-12-02)
 
 ### Chores
