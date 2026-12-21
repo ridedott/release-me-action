@@ -12,7 +12,7 @@
     "@semantic-release/exec": "^8.0.0",
     "@semantic-release/git": "^11.0.0",
     "@semantic-release/github": "^13.0.0",
-    "@semantic-release/npm": "^13.2.0",
+    "@semantic-release/npm": "^14.0.0",
     "@semantic-release/release-notes-generator": "^15.0.1",
     "@vercel/ncc": "^0.45.1",
     "conventional-commits-parser": "^5.0.0",
