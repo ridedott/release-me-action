@@ -1,3 +1,10 @@
+## [3.10.143](https://github.com/ridedott/release-me-action/compare/v3.10.142...v3.10.143) (2026-12-22)
+
+### Chores
+
+- **deps:** bump @semantic-release/github from 13.0.0 to 13.0.2
+  ([a346d3e](https://github.com/ridedott/release-me-action/commit/a346d3e098b3def81357a115f70859cecc665152))
+
 ## [3.10.142](https://github.com/ridedott/release-me-action/compare/v3.10.141...v3.10.142) (2026-12-22)
 
 ### Chores
