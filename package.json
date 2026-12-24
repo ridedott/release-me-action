@@ -30,7 +30,7 @@
     "@swc/core": "^1.16.32",
     "@swc/jest": "^0.2.39",
     "@tsconfig/node24": "^24.0.6",
-    "@types/conventional-changelog-writer": "^4.0.11",
+    "@types/conventional-changelog-writer": "^9.3.0",
     "@types/env-ci": "^3.1.4",
     "@types/hapi__joi": "^17.1.15",
     "@types/jest": "^30.0.0",
